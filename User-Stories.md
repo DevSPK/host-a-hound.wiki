@@ -41,7 +41,7 @@
 ## User Profile/Hosts Profile
 
 ### Create a Profile:
-* When I signup, I want to be able to add an image of myself, add information about me, address, city, state, country, lat/lng, price per night for me to host a hound, and let people know if I have any dogs.
+* When I signup, I want to be able to add an image of myself, add information about me, address, city, state, country, lat/lng, price per night for me to host a hound.
 
 ### Edit a Profile:
 * I want to be able to edit/update the image of myself, the information about me, and whether or not I have any dogs.
@@ -50,10 +50,10 @@
 * I want to view my profile and allow signed-in users to view my profile.  
 * I want to see all users' profiles in one place when I first log in. 
 * I want to be able to click on a user's profile and go to a page with more details about them.
-* From the user profile main page, I want to view individual hosts and get more information about them (address, city, state, country, lat/lng, price per night, rating, and reviews).
+* From the user profile main page, I want to view individual hosts and get more information about their address, city, state, country,  price per night, and reviews and see the hounds they own.
 
 ### Delete a Profile:
-* If I no longer want to be a user of the site, I want to be able to delete my user account/profile.
+* If I no longer want to be a user of the site, I want to be able to delete my user account/profile.  This will delete all information related to my account.
 
 ## Hounds:
 
@@ -68,37 +68,37 @@
 * When I select a hound, I want to go to that hound's page, where I can see more information and reviews about the hound.
 
 ### Delete a hound
-* As a hound owner, I want to be able to remove a hound I posted from the site.
+* I want to be able to remove a hound I posted from the site and any information related to that hound.
 
 ## Bookings 
 
 ### Create a booking
-* As a hound owner, I want to be able to reserve a booking for a host from the host's page with a button.  I want to be able to select from a drop-down list of my hounds for the booking.
+* I want to be able to reserve a booking for a host from the host's page with a button.  I want to be able to select from a drop-down list of my hounds for the booking.
 
 ### View bookings
 
-* As a host, I want to view all my scheduled bookings on a bookings page I can access from the profile drop-down.
-* As a hound owner, I want to view all of my scheduled bookings on a booking page I can access from the profile drop-down.
+* I want to view all my scheduled hostings on a bookings page I can access from the profile drop-down.
+* I want to view all of my hound's scheduled bookings on a booking page I can access from the profile drop-down.
 
 ### Delete a Booking
-* As a hound owner, I want to be able to remove my booking from a host with a button on the booking page.
+* I want to be able to remove my booking from a host with a button on the booking page.
 
 ### Edit a Booking
-* As a hound owner, I want to be able to edit my booking with a button on the booking page. 
+* I want to be able to edit my booking with a button on the booking page. 
 
 ## Host images
 
 ## Edit image
-*  As a host, I want to edit my image from a button on my profile page.
+*  I want to edit my image from a button on my profile page.
 
 ## Delete image
-* As a host, I want to be able to delete my images from a button on my profile page.
+* I want to be able to delete my images from a button on my profile page.
 
 ## View image
 * I want my images to be on the primary hosts' page and my page.
 
 ## Create images
-*  I want to be able to enter image URLs for my images when I create my user.
+*  I want to be able to enter image URLs for my images when I create my user and upload new images from my profile page.
 
 ## Hound images
 ### Edit images
@@ -111,4 +111,4 @@
 * I want my images to be on the hound's main page and my hound's page.
 
 ### Create images
-* I want to be able to enter image URLs for my hound's images when I create my hound.
+* I want to be able to enter image URLs for my hound's images when I create my hound and upload new images from my hound's page.
