@@ -7,6 +7,8 @@
 
 [Example Wireframes](https://github.com/DevSPK/host-a-hound/wiki/Example-Wireframes)
 
+[Database Schema](https://github.com/DevSPK/host-a-hound/wiki/Database-Schema)
+
 
 
 
