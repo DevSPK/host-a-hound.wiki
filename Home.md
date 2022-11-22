@@ -1,5 +1,7 @@
-Welcome to the host-a-hound wiki!
+# Host-a-Hound Wiki
 
-Check out these resources:
+
+[Features](https://github.com/DevSPK/host-a-hound/wiki/Features)Welcome to the host-a-hound wiki!
+
 
 
