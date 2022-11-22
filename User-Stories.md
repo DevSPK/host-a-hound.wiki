@@ -5,67 +5,67 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a signup form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a laid-out form.
-    * I would like the website to log me in upon completing the signup form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the signup form:
-    * I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
-    * I can try again without needing to refill the forms I entered valid data into.
+* When I'm on the `/signup` page:
+* I would like to be able to enter my email, username, and preferred password on a laid-out form.
+* I would like the website to log me in upon completing the signup form.
+* So that I can seamlessly access the site's functionality
+* When I enter invalid data on the signup form:
+* I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
+* I can try again without needing to refill the forms I entered valid data into.
 
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a login form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a laid-out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
-      * I can try again without needing to refill the forms I entered valid data into.
+* When I'm on the `/login` page:
+* I would like to be able to enter my email and password on a laid-out form.
+* I would like the website to log me in upon successful completion of the lob-up form.
+* So that I can seamlessly access the site's functionality
+* When I enter invalid data on the log-up form:
+* I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
+* I can try again without needing to refill the forms I entered valid data into.
 
 ### Demo User
 
 * As an unregistered and unauthorized user, I would like an easy-to-find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log in, and allow me access as a regular user.
-      * I can test the site's features and functionality without stopping and entering credentials.
+* When I'm on either the `/signup` or `/login` pages:
+* I can click on a Demo User button to log in, allowing me access as a regular user.
+* I can test the site's features and functionality without stopping and entering credentials.
 
 ### Log Out
 
 * As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
-  * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+* While on any page of the site:
+* I can log out of my account and be redirected to a page displaying available hosts.
+* So that I can easily log out to keep my information secure.
 
-## User Profile/Hosts
+## User Profile/Hosts Profile
 
 ### Create a Profile:
-*When I signup, I want to be able to add a picture of myself, add information (address, city, state, country, lat/lng, price per night) about me, and let people know if I have any dogs.
+* When I signup, I want to be able to add an image of myself, add information about me, address, city, state, country, lat/lng, price per night for me to host a hound, and let people know if I have any dogs.
 
 ### Edit a Profile:
-*I want to be able to edit/update the picture of myself, the information about me, and whether or not I have any dogs.
+* I want to be able to edit/update the image of myself, the information about me, and whether or not I have any dogs.
 
 ### View Profiles:
-*I want to view my profile and allow signed-in users to view my profile.  
-*I want to see all users' profiles in one place when I first log in. 
-*I want to be able to click on a user's profile and go to a page with more details about them.
-*As a hound owner, from the user profile main page, I want to view individual hosts and get more information about them (address, city, state, country, lat/lng, price per night, rating, and reviews).
+* I want to view my profile and allow signed-in users to view my profile.  
+* I want to see all users' profiles in one place when I first log in. 
+* I want to be able to click on a user's profile and go to a page with more details about them.
+* From the user profile main page, I want to view individual hosts and get more information about them (address, city, state, country, lat/lng, price per night, rating, and reviews).
 
 ### Delete a Profile:
-*If I no longer want to be a user of the site, I want to be able to delete my user account/profile.
+* If I no longer want to be a user of the site, I want to be able to delete my user account/profile.
 
 ## Hounds:
 
 ### Create a hound
-*I want to post a picture of my hound, with my hound's name, image, spayed/neutered status, and a description.  I want a button on the profile menu/navbar that takes me to a form to enter the above information.
+* I want to post an image of my hound, with my hound's name, image, spayed/neutered status, age, and description.  I want a button on the profile menu/navbar that takes me to a form to enter the above information.
 
 ### Edit a hound
-*I want to be able to edit my hound's name, picture, spayed/neutered status, and description.  I want a button on the hound's page that takes me to a form to edit the above information.
+* I want to be able to edit my hound's name, spayed/neutered status, age, and description.  I want a button on the hound's page that takes me to a form to edit the above information.
 
 ### View hounds
 * I want to see all the available hounds on one page.
-* When I select a hound, I want to go to that hound's page, where I can see more information about the hound.
+* When I select a hound, I want to go to that hound's page, where I can see more information and reviews about the hound.
 
 ### Delete a hound
 * As a hound owner, I want to be able to remove a hound I posted from the site.
@@ -88,51 +88,27 @@
 
 ## Host images
 
-## Edit pictures
-### As a host, I want to edit my pictures from a button on my profile page.
+## Edit image
+*  As a host, I want to edit my image from a button on my profile page.
 
-## Delete pictures
-### As a host, I want to be able to delete my pictures from a button on my profile page.
+## Delete image
+* As a host, I want to be able to delete my images from a button on my profile page.
 
-## View pictures
-### As a host, I want my pictures to be on the main hosts' page, and on my individual page.
+## View image
+* I want my images to be on the primary hosts' page and my page.
 
-## Create pictures
-*  As a host, I want to be able to enter image URLs for my pictures when I create my user.
+## Create images
+*  I want to be able to enter image URLs for my images when I create my user.
 
 ## Hound images
-### Edit pictures
-*  As a hound owner, I want to be able to edit my hound's images from a button on my hound's page.
+### Edit images
+*  I want to be able to edit my hound's images from a button on my hound's page.
 
-### Delete pictures
-*  As a hound owner, I want to be able to delete my hound's pictures from a button on my hound's page.
+### Delete images
+*  I want to be able to delete my hound's images from a button on my hound's page.
 
-### View pictures
-*  As a hound owner, I want my pictures to be on the hound's main page, and on my hound's page.
+### View images
+* I want my images to be on the hound's main page and my hound's page.
 
-### Create pictures
-* As a hound owner, I want to be able to enter image URLs for my hound's pictures when I create my hound.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-* As a logged-in user, I want to be able to set the dates I am available for hosting a hound from the profile menu and the navbar.
-* As a logged-in user, I want to be able to create, edit, delete, and view my personal about me page.
-* As a logged-in user, I want to be able to post and delete pictures of myself.
-
-
-
+### Create images
+* I want to be able to enter image URLs for my hound's images when I create my hound.
