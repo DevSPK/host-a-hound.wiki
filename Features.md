@@ -1,13 +1,13 @@
 # Features
 
 
-## Hosts
+## Hosts (each user can have multiple host profiles)
 * Create hosts
 * Read hosts
 * Update hosts
 * Delete hosts
 
-## Hounds
+## Hounds (each user can have multiple hounds)
 * Create hounds
 * Read hounds
 * Update hounds
