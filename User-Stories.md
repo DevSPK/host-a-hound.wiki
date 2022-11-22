@@ -41,34 +41,36 @@
 ## Hosts Profile
 
 ### Create a Profile:
-* I want to create a host profile from the user dropdown menu.   Via a form, I want to be able to add an image of myself, add information about me, address, city, state, country, lat/lng, and price per night for me to host a hound.  I want a link/button on the user dropdown menu to take me to this form.
+* I want to be able to have multiple host profiles.
+* I want to create a host profile from the user dropdown menu.   Via a form, I want to be able to add an image of the host and add information about the host, such as an address, city, state, country, lat/lng, and price per night to host a hound.  I want a link/button on the user dropdown menu to take me to this form.
 
 ### Edit a Profile:
-* I want to be able to edit/update the host image, the information about me, and whether or not I have any dogs from the dog detail page.
+* For each of my hosts' profiles, I want to be able to edit/update each host's image and other information about the host.
 
 ### View Profiles:
-* I want to view my profile and allow signed-in users to view host profile details.  
+* I want to view host profiles and allow signed-in users to view host profile details.  
 * I want to see all hosts' profiles in one place on the main page.
 * I want to be able to click on a host's profile and go to a page with more details about them.
-* From the main page when I select a host, I want to view individual hosts, get more information about their address, city, state, country, price per night, and reviews and see their hounds.
+* From the main page, when I select a host, I want to view individual hosts, get more information about their address, city, state, country, price per night, and reviews and see their hounds.
 
 ### Delete a Profile:
-* If I no longer want to be a host, I want to be able to delete my host profile.  This will delete all information related to my host profile including the image.
+*  I want to be able to delete one of my host profiles.  This will delete all information related to that host profile, including the image.
 
 ## Hounds:
 
 ### Create a hound
-* I want to post an image of my hound, with my hound's name, spayed/neutered status, age, and description.  I want a button on the user dropdown that takes me to a form to enter the above information.
+* I want to be able to create multiple hounds.
+* I want to post an image of the hound, with my hound's name, spayed/neutered status, age, and description.  I want a button on the user dropdown that takes me to a form to enter the above information.
 
 ### Edit a hound
-* I want to be able to edit my hound's name, spayed/neutered status, age, image, and description.  I want a button on the hound's page that takes me to a form to edit the above information.
+* For each hound I own, I want to be able to edit my hound's name, spayed/neutered status, age, image, and description.  I want a button on the hound's page that takes me to a form to edit the above information.
 
 ### View hounds
-* I want to see all the available hounds and their images on one page.
+* I want to see all of my hounds and their images on one page.
 * When I select a hound, I want to go to that hound's page, where I can see more information and reviews about the hound.
 
 ### Delete a hound
-* I want to be able to remove a hound I posted from the site and any information related to that hound.
+* I want to be able to remove one of the hounds I posted from the site and any information related to that hound, including the image.
 
 ## Bookings (Future feature)
 
