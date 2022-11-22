@@ -41,7 +41,7 @@
 ## User Profile/Hosts Profile
 
 ### Create a Profile:
-* When I signup, I want to be able to add an image of myself, add information about me, address, city, state, country, lat/lng, price per night for me to host a hound.
+* When I signup, I want to be able to add an image of myself, add information about me, address, city, state, country,  lat/lng, and price per night for me to host a hound.
 
 ### Edit a Profile:
 * I want to be able to edit/update the image of myself, the information about me, and whether or not I have any dogs.
@@ -50,7 +50,7 @@
 * I want to view my profile and allow signed-in users to view my profile.  
 * I want to see all users' profiles in one place when I first log in. 
 * I want to be able to click on a user's profile and go to a page with more details about them.
-* From the user profile main page, I want to view individual hosts and get more information about their address, city, state, country,  price per night, and reviews and see the hounds they own.
+* From the user profile main page, I want to view individual hosts, get more information about their address, city, state, country,  price per night, and reviews and see their own hounds.
 
 ### Delete a Profile:
 * If I no longer want to be a user of the site, I want to be able to delete my user account/profile.  This will delete all information related to my account.
@@ -88,27 +88,45 @@
 
 ## Host images
 
-## Edit image
-*  I want to edit my image from a button on my profile page.
+### Edit image
+* I want to edit my image from a button on my profile page.
 
-## Delete image
+### Delete image
 * I want to be able to delete my images from a button on my profile page.
 
-## View image
+### View image
 * I want my images to be on the primary hosts' page and my page.
 
-## Create images
-*  I want to be able to enter image URLs for my images when I create my user and upload new images from my profile page.
+### Create images
+* I want to be able to enter image URLs for my images when I create my user and upload new images from my profile page.
 
 ## Hound images
 ### Edit images
-*  I want to be able to edit my hound's images from a button on my hound's page.
+* I want to be able to edit my hound's images from a button on my hound's page.
 
 ### Delete images
-*  I want to be able to delete my hound's images from a button on my hound's page.
+* I want to be able to delete my hound's images from a button on my hound's page.
 
 ### View images
 * I want my images to be on the hound's main page and my hound's page.
 
 ### Create images
 * I want to be able to enter image URLs for my hound's images when I create my hound and upload new images from my hound's page.
+
+## Reviews
+
+### Create Reviews
+* I want to be able to create reviews for hounds I've hosted from the hound's page.
+* I want to be able to create reviews for the hosts my hound has booked from the host's page.
+
+### View Reviews
+* I want reviews for the host and the hound on their pages.
+* I want to see all of my reviews of others and all of the reviews I have made from a profile drop-down link.
+
+### Edit Reviews
+* I want to be able to edit reviews I created on my reviews page.
+
+### Delete Reviews
+* I want to be able to delete reviews I created on my reviews page.
+
+
