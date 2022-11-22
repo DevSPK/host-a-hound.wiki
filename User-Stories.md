@@ -38,22 +38,22 @@
 * I can log out of my account and be redirected to a page displaying available hosts.
 * So that I can easily log out to keep my information secure.
 
-## User Profile/Hosts Profile
+## Hosts Profile
 
 ### Create a Profile:
-* When I signup, I want to be able to add an image of myself, add information about me, address, city, state, country,  lat/lng, and price per night for me to host a hound.
+* I want to create a host profile from the navbar/dropdown menu.   Via a form, I want to be able to add an image of myself, add information about me, address, city, state, country, lat/lng, and price per night for me to host a hound.
 
 ### Edit a Profile:
-* I want to be able to edit/update the image of myself, the information about me, and whether or not I have any dogs.
+* I want to be able to edit/update the host image of myself, the information about me, and whether or not I have any dogs.
 
 ### View Profiles:
-* I want to view my profile and allow signed-in users to view my profile.  
-* I want to see all users' profiles in one place when I first log in. 
-* I want to be able to click on a user's profile and go to a page with more details about them.
-* From the user profile main page, I want to view individual hosts, get more information about their address, city, state, country,  price per night, and reviews and see their own hounds.
+* I want to view my profile and allow signed-in users to view my profile details.  
+* I want to see all hosts' profiles in one place on the main page.
+* I want to be able to click on a host's profile and go to a page with more details about them.
+* From the main page, I want to view individual hosts, get more information about their address, city, state, country, price per night, and reviews and see their hounds.
 
 ### Delete a Profile:
-* If I no longer want to be a user of the site, I want to be able to delete my user account/profile.  This will delete all information related to my account.
+* If I no longer want to be a host, I want to be able to delete my host profile.  This will delete all information related to my host account.
 
 ## Hounds:
 
@@ -73,12 +73,12 @@
 ## Bookings 
 
 ### Create a booking
-* I want to be able to reserve a booking for a host from the host's page with a button.  I want to be able to select from a drop-down list of my hounds for the booking.
+* I want to be able to reserve a booking for a host from the host's page with a button.  I want to be able to select from a dropdown list of my hounds for the booking.
 
 ### View bookings
 
-* I want to view all my scheduled hostings on a bookings page I can access from the profile drop-down.
-* I want to view all of my hound's scheduled bookings on a booking page I can access from the profile drop-down.
+* I want to view all my scheduled hostings on a bookings page I can access from the profile dropdown.
+* I want to view all of my hound's scheduled bookings on a booking page I can access from the profile dropdown.
 
 ### Delete a Booking
 * I want to be able to remove my booking from a host with a button on the booking page.
@@ -98,7 +98,7 @@
 * I want my images to be on the primary hosts' page and my page.
 
 ### Create images
-* I want to be able to enter image URLs for my images when I create my user and upload new images from my profile page.
+* I want to be able to enter image URLs for my images when I create my host profile and upload new images from my profile page.
 
 ## Hound images
 ### Edit images
@@ -121,7 +121,7 @@
 
 ### View Reviews
 * I want reviews for the host and the hound on their pages.
-* I want to see all of my reviews of others and all of the reviews I have made from a profile drop-down link.
+* I want to see my reviews of others and the reviews I have made from a profile dropdown link.
 
 ### Edit Reviews
 * I want to be able to edit reviews I created on my reviews page.
